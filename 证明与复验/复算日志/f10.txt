@@ -1,0 +1,19 @@
+cost 1708 A 38-39 r 1-1 k 0-0 location 0 b 2-2 i 1-1 check 0 line 0 depth 45 NL 8 tight 1 sleep 0
+bits 27 batchPower 18 qMillions 39 first -1/-1 -1/-1 -1/-1 -1/-1 -1/-1
+table 0.368 s nl 8 tight 0 price entries 2070282240 compact 345 MB
+table 0.396 s nl 8 tight 1 price entries 2070282240 compact 345 MB
+table 0.387 s nl 8 tight 2 price entries 2070282240 compact 345 MB
+table 0.386 s nl 8 tight 0 price entries 2070282240 compact 345 MB
+table 0.395 s nl 8 tight 1 price entries 2070282240 compact 345 MB
+table 0.395 s nl 8 tight 2 price entries 2070282240 compact 345 MB
+table 0.040 s nl 1 tight 0 price entries 258785280 compact 517 MB
+initialized 7.479 s prices 31449600 pinches 10
+0.002s work 111843 64.40M/s live 94302 opened 469838 active 38811 repeated 27462 clash 31 queue 357996 deep 5 leaf 0 round 7 verified 0
+0.004s work 636131 163.00M/s live 461572 opened 2287362 active 123309 repeated 91206 clash 535 queue 1651232 deep 6 leaf 0 round 9 verified 0
+0.008s work 1684707 219.15M/s live 976884 opened 4643673 active 221361 repeated 157022 clash 1100 queue 2958967 deep 7 leaf 0 round 13 verified 0
+0.012s work 2995427 253.59M/s live 1418518 opened 6673054 active 303369 repeated 223501 clash 1372 queue 3677628 deep 8 leaf 0 round 18 verified 0
+0.012s work 3257571 262.28M/s live 1506388 opened 7047931 active 317041 repeated 236908 clash 1405 queue 3790361 deep 9 leaf 0 round 19 verified 0
+0.020s work 6403299 316.14M/s live 2268898 opened 10514920 active 470912 repeated 365561 clash 1653 queue 4111622 deep 10 leaf 0 round 31 verified 0
+0.092s work 39171299 427.51M/s live 9496968 opened 42040433 active 1902485 repeated 1745610 clash 3797 queue 2869135 deep 11 leaf 0 round 156 verified 0
+1.122s work 421098930 375.22M/s live 97540086 opened 421098929 active 18774936 repeated 19529904 clash 38432 queue 0 deep 11 leaf 0 round 1636 verified 0
+complete

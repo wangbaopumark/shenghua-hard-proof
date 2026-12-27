@@ -1,0 +1,27 @@
+cost 1708 A 38-38 r 1-1 k 3-3 location 1 b 5-5 i 1-1 check 1 line 0 depth 45 NL 8 tight 1 sleep 0
+bits 0 batchPower 14 qMillions 40 first -1/-1 -1/-1 -1/-1 -1/-1 -1/-1
+table 0.375 s nl 8 tight 0 price entries 2017198080 compact 336 MB
+table 0.390 s nl 8 tight 1 price entries 2017198080 compact 336 MB
+table 0.391 s nl 8 tight 2 price entries 2017198080 compact 336 MB
+table 0.402 s nl 8 tight 0 price entries 2017198080 compact 336 MB
+table 0.383 s nl 8 tight 1 price entries 2017198080 compact 336 MB
+table 0.377 s nl 8 tight 2 price entries 2017198080 compact 336 MB
+table 0.041 s nl 1 tight 0 price entries 252149760 compact 504 MB
+table 0.515 s nl 8 tight 0 price entries 3025797120 compact 168 MB
+table 0.532 s nl 8 tight 1 price entries 3025797120 compact 168 MB
+table 0.514 s nl 8 tight 2 price entries 3025797120 compact 168 MB
+table 0.559 s nl 8 tight 0 price entries 3025797120 compact 168 MB
+table 0.517 s nl 8 tight 1 price entries 3025797120 compact 168 MB
+table 0.527 s nl 8 tight 2 price entries 3025797120 compact 168 MB
+table 0.419 s nl 8 tight 0 price entries 2017198080 compact 28 MB
+table 0.398 s nl 8 tight 1 price entries 2017198080 compact 28 MB
+table 0.399 s nl 8 tight 2 price entries 2017198080 compact 28 MB
+table 0.395 s nl 8 tight 0 price entries 2017198080 compact 28 MB
+table 0.390 s nl 8 tight 1 price entries 2017198080 compact 28 MB
+table 0.387 s nl 8 tight 2 price entries 2017198080 compact 28 MB
+initialized 15.935 s prices 30643200 pinches 10
+0.448s work 72011 0.16M/s live 71986 opened 500920 active 4149 repeated 0 clash 0 queue 428910 deep 5 leaf 0 round 9 verified 72011
+0.544s work 88395 0.16M/s live 88273 opened 614034 active 4310 repeated 0 clash 0 queue 525640 deep 6 leaf 0 round 10 verified 88395
+10.552s work 3184971 0.30M/s live 1705038 opened 18810625 active 81519 repeated 0 clash 0 queue 15625655 deep 6 leaf 0 round 199 verified 3184971
+12.494s work 4004171 0.32M/s live 2079914 opened 23623953 active 96733 repeated 0 clash 0 queue 19619783 deep 6 leaf 0 round 249 verified 4004171
+limit

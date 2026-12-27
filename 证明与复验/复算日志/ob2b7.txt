@@ -1,0 +1,13 @@
+order 0 (0=plus minus 1=minus plus 2=one or two drops 3=no drop) equipment 3
+cost 1708 A 38-39 r 2-2 k 3-3 location 0 b 7-7 i 2-2 check 0 line 0 depth 45 NL 8 tight 1 sleep 0
+bits 27 batchPower 17 qMillions 30 first -1/-1 -1/-1 -1/-1 -1/-1 -1/-1
+table 0.628 s nl 8 tight 0 price entries 3105423360 compact 517 MB
+table 0.613 s nl 8 tight 1 price entries 3105423360 compact 517 MB
+table 0.069 s nl 1 tight 0 price entries 388177920 compact 776 MB
+initialized 2.565 s prices 94348800 pinches 10
+0.003s work 58532 21.24M/s live 28929 opened 150123 active 10061 repeated 9794 clash 9 queue 91592 deep 5 leaf 0 round 7 verified 0
+0.003s work 150124 44.35M/s live 61355 opened 303866 active 19424 repeated 21398 clash 17 queue 153743 deep 6 leaf 0 round 8 verified 0
+0.006s work 1460844 228.25M/s live 301681 opened 1710577 active 69542 repeated 96398 clash 68 queue 249734 deep 7 leaf 0 round 18 verified 0
+0.013s work 2715634 201.36M/s live 461916 opened 2716425 active 106336 repeated 151374 clash 87 queue 792 deep 8 leaf 0 round 39 verified 0
+0.017s work 2717850 160.54M/s live 462127 opened 2717849 active 106385 repeated 151458 clash 87 queue 0 deep 8 leaf 0 round 45 verified 0
+complete

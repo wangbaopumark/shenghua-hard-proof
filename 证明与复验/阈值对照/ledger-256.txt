@@ -1,0 +1,5 @@
+oak/pine  rows 3932160  values 15728640  dependencies 79667665
+fig/fjord  rows 3932160  values 15728640  dependencies 79409601
+willow  rows 3932160  values 15728640  dependencies 79659752
+bloom  rows 3932160  values 15728640  dependencies 79667665
+shoal  rows 3932160  values 15728640  dependencies 73649916

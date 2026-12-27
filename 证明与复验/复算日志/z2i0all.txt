@@ -1,0 +1,39 @@
+cost 1708 A 38-39 r 2-2 k 0-3 location 0 b 0-3 i 0-0 check 0 line 0 depth 45 NL 8 tight 1 sleep 0
+bits 25 batchPower 17 qMillions 12 first -1/-1 -1/-1 -1/-1 -1/-1 -1/-1
+CPU attack layer 36 elapsed 4.22
+CPU attack layer 32 elapsed 10.12
+CPU attack layer 28 elapsed 15.58
+CPU attack layer 24 elapsed 21.55
+CPU attack layer 20 elapsed 27.10
+CPU attack layer 16 elapsed 33.38
+CPU attack layer 12 elapsed 39.06
+CPU attack layer 8 elapsed 43.99
+CPU attack layer 4 elapsed 48.26
+CPU attack layer 0 elapsed 51.44
+CPU generated 3105423360 values 51.443s
+CPU attack layer 36 elapsed 4.86
+CPU attack layer 32 elapsed 11.69
+CPU attack layer 28 elapsed 18.39
+CPU attack layer 24 elapsed 24.75
+CPU attack layer 20 elapsed 30.63
+CPU attack layer 16 elapsed 36.20
+CPU attack layer 12 elapsed 41.31
+CPU attack layer 8 elapsed 46.15
+CPU attack layer 4 elapsed 50.33
+CPU attack layer 0 elapsed 53.31
+CPU generated 3105423360 values 53.311s
+CPU attack layer 36 elapsed 0.79
+CPU attack layer 32 elapsed 1.89
+CPU attack layer 28 elapsed 3.07
+CPU attack layer 24 elapsed 4.09
+CPU attack layer 20 elapsed 5.05
+CPU attack layer 16 elapsed 5.97
+CPU attack layer 12 elapsed 6.81
+CPU attack layer 8 elapsed 7.63
+CPU attack layer 4 elapsed 8.43
+CPU attack layer 0 elapsed 9.18
+CPU generated 388177920 values 9.180s
+Serial map start 114.529
+time 13.762 inputs 106001888 rate 7.70 M/s active 16255876 repeated 3944738 deep 10 leaf 0
+time 20.862 inputs 155283505 rate 7.44 M/s active 24831143 repeated 6194448 deep 10 leaf 0
+complete

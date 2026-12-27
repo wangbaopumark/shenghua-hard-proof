@@ -1,0 +1,43 @@
+'use strict'
+// Verify actual cell masks and the incidence facts used by lagoon_rule.h.
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict')
+const here=fs.existsSync(path.join(__dirname,'board.h'))?__dirname:path.join(__dirname,'..')
+const b=fs.readFileSync(path.join(here,'board.h'),'utf8')
+const cells=b.split('cells[169]={')[1].split('}')[0].split(',').map(Number)
+const types='.#krbg+PQS@!f|>GRBXZWHCTDO'
+const txt=fs.readFileSync(process.argv[2]||path.join(__dirname,'lagoon_core.h'),'utf8')
+const src=txt.slice(txt.indexOf('FN int surfDebt(')).split('FN bool surfSchedule(')[0]
+const type=p=>types[cells[p]],all=[...cells.keys()],of=t=>all.filter(p=>type(p)===t)
+const adj=p=>[p-13,p-1,p+1,p+13].filter(q=>q>=0&&q<169&&Math.abs(p%13-q%13)<=1)
+const union=(...sets)=>[...new Set(sets.flat())].sort((a,b)=>a-b)
+const boundary=S=>union(...S.map(adj)).filter(p=>!S.includes(p))
+function mask(name){
+ const parts=src.split('V '+name+'{')[1].split('}')[0].split(',').map(s=>BigInt(s.trim().replace(/ull$/i,'')))
+ assert.equal(parts.length,3)
+ return all.filter(p=>!!(parts[p>>6]&(1n<<BigInt(p%64))))
+}
+const I=mask('roomI'),B=mask('roomB'),A=[39,52,65],inter=mask('inner')
+assert.deepEqual(I,[67,68,79,80,81,91,92,93,94,106,107,108])
+assert.deepEqual(B,[117,118,130,131,143,144,145,156,157])
+assert.deepEqual(inter,[66,78,104,105,119])
+assert.deepEqual(mask('west'),union(A,[26,40,53]))
+assert.deepEqual(mask('edgeI'),[54,55,69,82,95,109,120,121])
+assert.deepEqual(boundary(I),union(inter,mask('edgeI')))
+assert.deepEqual(boundary(B),[104,105,119,132,146,158])
+assert.deepEqual(boundary(A),[26,40,53,66,78])
+assert.deepEqual(adj(80),[67,79,81,93])
+assert(adj(80).every(p=>I.includes(p)))
+assert.deepEqual(adj(144),[131,143,145,157])
+assert(adj(144).every(p=>B.includes(p)))
+assert.deepEqual(adj(54),[41,53,55,67])
+assert(adj(54).every(p=>!B.includes(p)&&!boundary(B).includes(p)))
+assert.deepEqual(adj(52),[39,53,65])
+assert.deepEqual(adj(41),[28,40,42,54])
+assert.deepEqual(adj(122),[109,121,123,135])
+assert.deepEqual(of('k'),[80,159,163])
+for(const [t,S] of Object.entries({'#':[1,3,15,9,24,25,26,40,55,66,69,78,95,105,109,119,121,135,146],'|':[53,104,120],
+  G:[82,132,158],P:[28,39,42,123],O:[23,54],X:[41],b:[65],T:[52],B:[79,144],D:[94],R:[106,108]}))
+  for(const p of S)assert.equal(type(p),t,'cell '+p)
+for(const p of [79,94,106,108])assert(adj(p).every(q=>I.includes(q)||boundary(I).includes(q)))
+for(const p of [1,3,15,9,24,25])assert(!union(boundary(A),boundary(B),boundary(I)).includes(p))
+console.log('passed gate masks, A/B/I boundaries, key 80, B144 stands, T52 stands, stone 54, X41 and C122 potions')

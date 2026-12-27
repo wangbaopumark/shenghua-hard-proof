@@ -1,0 +1,7 @@
+cost 1708 A 38-39 r 2-2 k 0-1 location 2 b 4-5 i 2-2 row 8 tight 2 blue 0 red 0 shield 1
+CPU attack layer 32 elapsed 17.82
+CPU attack layer 24 elapsed 37.33
+CPU attack layer 16 elapsed 55.37
+CPU attack layer 8 elapsed 70.58
+CPU attack layer 0 elapsed 82.22
+PASS ledger recurrence 3105423360 values 82.224s

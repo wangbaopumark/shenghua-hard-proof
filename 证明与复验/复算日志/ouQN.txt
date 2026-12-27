@@ -1,0 +1,28 @@
+order 2 (0=plus minus 1=minus plus 2=one or two drops 3=no drop) equipment 1
+cost 1708 A 38-40 r 2-7 k 0-3 location 0 b 0-25 i 0-7 check 0 line 0 depth 45 NL 1 tight 0 sleep 0
+bits 23 batchPower 17 qMillions 10 first -1/-1 -1/-1 -1/-1 -1/-1 -1/-1
+CPU attack layer 36 elapsed 5.07
+CPU attack layer 32 elapsed 10.71
+CPU attack layer 28 elapsed 16.28
+CPU attack layer 24 elapsed 21.90
+CPU attack layer 20 elapsed 27.31
+CPU attack layer 16 elapsed 32.24
+CPU attack layer 12 elapsed 36.72
+CPU attack layer 8 elapsed 40.86
+CPU attack layer 4 elapsed 45.10
+CPU attack layer 0 elapsed 48.29
+CPU generated 1061683200 values 48.289s
+CPU attack layer 36 elapsed 5.25
+CPU attack layer 32 elapsed 11.02
+CPU attack layer 28 elapsed 16.06
+CPU attack layer 24 elapsed 20.83
+CPU attack layer 20 elapsed 25.29
+CPU attack layer 16 elapsed 29.83
+CPU attack layer 12 elapsed 33.68
+CPU attack layer 8 elapsed 37.08
+CPU attack layer 4 elapsed 40.24
+CPU attack layer 0 elapsed 43.48
+CPU generated 1061683200 values 43.481s
+Serial map start 92.968
+time 0.000 inputs 1 rate 0.08 M/s active 0 repeated 0 deep 0 leaf 0
+complete

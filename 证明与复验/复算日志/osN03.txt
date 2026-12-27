@@ -1,0 +1,73 @@
+order 2 (0=plus minus 1=minus plus 2=one or two drops 3=no drop) equipment 3
+cost 1708 A 38-39 r 0-3 k 0-3 location 0 b 0-25 i 0-3 check 0 line 0 depth 45 NL 4 tight 1 sleep 0
+bits 25 batchPower 17 qMillions 10 first -1/-1 -1/-1 -1/-1 -1/-1 -1/-1
+CPU attack layer 36 elapsed 8.53
+CPU attack layer 32 elapsed 20.76
+CPU attack layer 28 elapsed 32.77
+CPU attack layer 24 elapsed 43.70
+CPU attack layer 20 elapsed 53.85
+CPU attack layer 16 elapsed 63.30
+CPU attack layer 12 elapsed 71.97
+CPU attack layer 8 elapsed 80.14
+CPU attack layer 4 elapsed 87.23
+CPU attack layer 0 elapsed 92.53
+CPU generated 2070282240 values 92.529s
+CPU attack layer 36 elapsed 8.05
+CPU attack layer 32 elapsed 19.45
+CPU attack layer 28 elapsed 31.08
+CPU attack layer 24 elapsed 42.18
+CPU attack layer 20 elapsed 52.50
+CPU attack layer 16 elapsed 62.10
+CPU attack layer 12 elapsed 71.10
+CPU attack layer 8 elapsed 79.27
+CPU attack layer 4 elapsed 86.24
+CPU attack layer 0 elapsed 91.45
+CPU generated 2070282240 values 91.447s
+CPU attack layer 36 elapsed 1.97
+CPU attack layer 32 elapsed 4.83
+CPU attack layer 28 elapsed 7.67
+CPU attack layer 24 elapsed 10.34
+CPU attack layer 20 elapsed 12.91
+CPU attack layer 16 elapsed 15.34
+CPU attack layer 12 elapsed 17.57
+CPU attack layer 8 elapsed 19.72
+CPU attack layer 4 elapsed 21.64
+CPU attack layer 0 elapsed 23.19
+CPU generated 517570560 values 23.193s
+Serial map start 207.980
+time 15.143 inputs 118489088 rate 7.82 M/s active 11826710 repeated 6367640 deep 9 leaf 0
+time 17.389 inputs 136090603 rate 7.83 M/s active 13569459 repeated 7480698 deep 10 leaf 0
+time 32.470 inputs 257949696 rate 7.94 M/s active 26650853 repeated 15476713 deep 10 leaf 0
+time 47.538 inputs 365953024 rate 7.70 M/s active 39154852 repeated 23994266 deep 10 leaf 0
+time 62.638 inputs 489684992 rate 7.82 M/s active 53117054 repeated 31562386 deep 10 leaf 0
+time 77.791 inputs 610271232 rate 7.85 M/s active 66709052 repeated 39846927 deep 10 leaf 0
+time 92.793 inputs 726663168 rate 7.83 M/s active 79362470 repeated 47984741 deep 10 leaf 0
+time 98.741 inputs 766790293 rate 7.77 M/s active 83981850 repeated 51422189 deep 11 leaf 0
+time 113.785 inputs 875560960 rate 7.69 M/s active 97201353 repeated 59168410 deep 11 leaf 0
+time 128.836 inputs 988807168 rate 7.67 M/s active 109963018 repeated 68878933 deep 11 leaf 0
+time 143.845 inputs 1095761920 rate 7.62 M/s active 122786152 repeated 77491834 deep 11 leaf 0
+time 158.882 inputs 1197473792 rate 7.54 M/s active 135013989 repeated 86416163 deep 11 leaf 0
+time 174.024 inputs 1296039936 rate 7.45 M/s active 146966297 repeated 95164694 deep 11 leaf 0
+time 189.045 inputs 1395654656 rate 7.38 M/s active 159475038 repeated 104116106 deep 11 leaf 0
+time 204.046 inputs 1494220800 rate 7.32 M/s active 171055898 repeated 113418080 deep 11 leaf 0
+time 219.058 inputs 1590689792 rate 7.26 M/s active 182249817 repeated 122909190 deep 11 leaf 0
+time 223.072 inputs 1616850418 rate 7.25 M/s active 185693941 repeated 125442782 deep 12 leaf 0
+time 238.091 inputs 1711276032 rate 7.19 M/s active 198394001 repeated 134151956 deep 12 leaf 0
+time 253.163 inputs 1810890752 rate 7.15 M/s active 211746083 repeated 143705797 deep 12 leaf 0
+time 268.247 inputs 1910505472 rate 7.12 M/s active 223792118 repeated 153528208 deep 12 leaf 0
+time 283.336 inputs 2015363072 rate 7.11 M/s active 236240554 repeated 162694210 deep 12 leaf 0
+time 298.480 inputs 2114977792 rate 7.09 M/s active 248390037 repeated 171317692 deep 12 leaf 0
+time 313.519 inputs 2218786816 rate 7.08 M/s active 260590438 repeated 180588330 deep 12 leaf 0
+time 328.662 inputs 2320498688 rate 7.06 M/s active 273281400 repeated 190448779 deep 12 leaf 0
+time 343.791 inputs 2422210560 rate 7.05 M/s active 285102945 repeated 200781141 deep 12 leaf 0
+time 358.888 inputs 2522873856 rate 7.03 M/s active 297628178 repeated 210772912 deep 12 leaf 0
+time 373.907 inputs 2620391424 rate 7.01 M/s active 310738497 repeated 221585834 deep 12 leaf 0
+time 388.948 inputs 2720006144 rate 6.99 M/s active 323741588 repeated 231984016 deep 12 leaf 0
+time 404.078 inputs 2815426560 rate 6.97 M/s active 335903633 repeated 243018875 deep 12 leaf 0
+time 419.084 inputs 2922381312 rate 6.97 M/s active 348812456 repeated 252754688 deep 12 leaf 0
+time 434.167 inputs 3039821824 rate 7.00 M/s active 361079596 repeated 260808061 deep 12 leaf 0
+time 449.187 inputs 3155165184 rate 7.02 M/s active 373326904 repeated 269884996 deep 12 leaf 0
+time 464.272 inputs 3262119936 rate 7.03 M/s active 385550563 repeated 278676407 deep 12 leaf 0
+time 479.315 inputs 3378511872 rate 7.05 M/s active 400294741 repeated 288959966 deep 12 leaf 0
+time 491.005 inputs 3465521478 rate 7.06 M/s active 411471155 repeated 296455617 deep 12 leaf 0
+complete

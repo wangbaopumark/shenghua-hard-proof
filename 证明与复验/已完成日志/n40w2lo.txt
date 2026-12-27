@@ -1,0 +1,24 @@
+order 0 (0=plus minus 1=minus plus 2=one or two drops 3=no drop) equipment 3
+cost 1708 A 40-40 r 2-2 k 0-1 location 2 b 0-5 i 0-2 check 0 line 0 depth 45 NL 8 tight 1 sleep 0
+bits 27 batchPower 17 qMillions 30 first -1/-1 -1/-1 -1/-1 -1/-1 -1/-1
+table 0.356 s nl 8 tight 0 price entries 3185049600 compact 530 MB
+table 0.361 s nl 8 tight 1 price entries 3185049600 compact 530 MB
+table 0.041 s nl 1 tight 0 price entries 398131200 compact 796 MB
+initialized 1.958 s prices 96768000 pinches 10
+0.001s work 118618 217.01M/s live 111857 opened 528264 active 51147 repeated 37130 clash 82 queue 409647 deep 5 leaf 0 round 7 verified 0
+0.001s work 380762 353.18M/s live 331970 opened 1847196 active 112438 repeated 72271 clash 316 queue 1466435 deep 6 leaf 0 round 9 verified 0
+0.006s work 773978 138.75M/s live 609108 opened 3272558 active 145893 repeated 96121 clash 528 queue 2498581 deep 7 leaf 0 round 12 verified 0
+0.007s work 1560410 237.66M/s live 915859 opened 5012199 active 178809 repeated 126980 clash 679 queue 3451790 deep 8 leaf 0 round 18 verified 0
+0.007s work 1691482 252.66M/s live 948293 opened 5195658 active 184138 repeated 131642 clash 692 queue 3504177 deep 9 leaf 0 round 19 verified 0
+0.007s work 1953626 281.68M/s live 999067 opened 5483745 active 196501 repeated 140480 clash 701 queue 3530120 deep 10 leaf 0 round 21 verified 0
+0.007s work 2215770 309.58M/s live 1038858 opened 5706321 active 208170 repeated 148306 clash 707 queue 3490552 deep 11 leaf 0 round 23 verified 0
+0.008s work 3133274 395.14M/s live 1184528 opened 6560954 active 256186 repeated 178391 clash 719 queue 3427681 deep 12 leaf 0 round 30 verified 0
+0.012s work 7851866 633.24M/s live 1964108 opened 10944101 active 499055 repeated 363450 clash 837 queue 3092236 deep 13 leaf 0 round 66 verified 0
+0.017s work 13094746 750.66M/s live 3014452 opened 16569095 active 819912 repeated 605027 clash 1026 queue 3474350 deep 14 leaf 0 round 106 verified 0
+0.079s work 79023962 994.56M/s live 15477996 opened 81700660 active 4687285 repeated 3838980 clash 3001 queue 2676699 deep 15 leaf 0 round 609 verified 0
+0.080s work 79417178 994.68M/s live 15547031 opened 82073295 active 4709635 repeated 3856721 clash 3016 queue 2656118 deep 16 leaf 0 round 612 verified 0
+1.570s work 1522782042 969.90M/s live 292564629 opened 1525185231 active 99846501 repeated 86546274 clash 49008 queue 2403190 deep 17 leaf 0 round 11624 verified 0
+3.938s work 3907112794 992.17M/s live 760277200 opened 3908235064 active 249161945 repeated 224828741 clash 130074 queue 1122271 deep 18 leaf 0 round 29815 verified 0
+13.938s work 13622955866 977.39M/s live 2430417807 opened 13624128524 active 773928923 repeated 776045354 clash 398303 queue 1172659 deep 18 leaf 0 round 103941 verified 0
+16.448s work 16036373771 974.99M/s live 2929291791 opened 16036373770 active 929250690 repeated 931788686 clash 490651 queue 0 deep 18 leaf 0 round 122368 verified 0
+complete
